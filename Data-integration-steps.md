@@ -31,4 +31,20 @@ In order to independently test data integration following steps can be done.
 7. Go to the polar dashboard instance where you want to test the integration and add `?catalog=pr-10` where 10 needs to be replaced by the number of the pull request. For example `https://gtif-cerulean.github.io/eodash-client/uc1dashboard/?catalog=pr-10`.
 8. If all looks as expected request [@EOX](https://github.com/santilland) or [@David Arthurs](https://github.com/DavidArthurs) to merge the pull request
 
-## Example workflow in [GitHub online editor](https://github.dev/gtif-cerulean/catalog)
+## Example workflow in [GitHub online editor](https://github.dev/gtif-cerulean/catalog) creating a CMEMS existing dataset with a new style
+
+1. go to [github.dev](https://github.dev/gtif-cerulean/catalog), create a new branch by clicking on `main` in the bottom, follow by typing your new branch name on the top of the window and click `enter`.
+
+![image](https://github.com/user-attachments/assets/eaad7e1a-ebfe-43bd-9722-dbfae8d1ac9c)
+
+![image](https://github.com/user-attachments/assets/f600ab6c-2243-4f91-b95a-3b1a3c3b8bdb)
+
+
+2. Create a new collection file and reference it in the corresponding catalog.
+
+![image](https://github.com/user-attachments/assets/7a3b8b73-fc6f-4893-b895-0686fd5e694e)
+
+3. Stage new or changed files (`via source control icon on the left`), write a commit message describing your changes and click `Commit and Push`.
+
+![image](https://github.com/user-attachments/assets/c2db1a14-dac2-4f53-867c-f8f7ddb46a14)
+
