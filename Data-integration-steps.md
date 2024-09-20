@@ -48,3 +48,12 @@ In order to independently test data integration following steps can be done.
 
 ![image](https://github.com/user-attachments/assets/c2db1a14-dac2-4f53-867c-f8f7ddb46a14)
 
+4. Create Pull Request through the interface and fill the description with added or changed collection file names. 
+
+![image](https://github.com/user-attachments/assets/93536a8b-bfdb-4a79-90f4-bf6f62838db6)
+
+5. Wait until the [pipeline successfully finishes](https://github.com/gtif-cerulean/catalog/pull/7) (with a green checkbox) - need to refresh the page
+![image](https://github.com/user-attachments/assets/a5adc687-9b65-4ab0-bce5-b743735c892b)
+
+6. Test out the integration.
+
