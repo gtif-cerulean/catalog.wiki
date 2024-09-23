@@ -1,1 +1,1 @@
-Welcome to the catalog wiki!
+For guide on how to integrate and test new datasets, refer to [Data integration steps page](https://github.com/gtif-cerulean/catalog/wiki/Data-integration-steps)
