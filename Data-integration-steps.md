@@ -1,4 +1,4 @@
-This is a specialized page for CIF Catalog based on the [original eodash-catalog wiki](https://github.com/eurodatacube/eodash-catalog/wiki). Please checkc it for more details on individual topics.
+This is a specialized page for CIF Catalog based on the [original eodash-catalog wiki](https://github.com/eurodatacube/eodash-catalog/wiki). Please check it for more details on individual topics.
 
 In this page we try to cover potential data sources and what options for integration can be explored independently.
 Following sections cover different ways that data is provided.
